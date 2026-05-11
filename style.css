@@ -1,0 +1,272 @@
+/* --- 1. DASAR & TYPOGRAPHY --- */
+body {
+    margin: 0; [cite: 32]
+    font-family: 'Poppins', sans-serif; [cite: 33]
+}
+
+html {
+    scroll-behavior: smooth; [cite: 36]
+}
+
+/* --- 2. HERO SECTION --- */
+.hero {
+    position: relative; [cite: 41]
+    height: 100vh; [cite: 42]
+    background: url('../images/bg1.jpeg') center/cover no-repeat; [cite: 43]
+    display: flex; [cite: 44]
+    justify-content: center; [cite: 45]
+    align-items: center; [cite: 46]
+    text-align: center; [cite: 47]
+    overflow: hidden; [cite: 48]
+}
+
+.overlay {
+    position: absolute; [cite: 50]
+    width: 100%; [cite: 51]
+    height: 100%; [cite: 52]
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)); [cite: 53, 54, 55]
+    backdrop-filter: blur(2px); [cite: 58]
+}
+
+.hero-content {
+    position: relative; [cite: 61]
+    color: white; [cite: 62]
+    animation: fadeln 1.5s ease-in-out; [cite: 63]
+    z-index: 2; [cite: 64]
+}
+
+.hero-content h1 {
+    font-size: 60px; [cite: 67]
+    margin-bottom: 10px; [cite: 68]
+    letter-spacing: 2px; [cite: 69]
+}
+
+.hero-content p {
+    font-size: 18px; [cite: 73]
+    margin-bottom: 25px; [cite: 74]
+}
+
+/* --- 3. BUTTONS --- */
+.hero-btn a {
+    text-decoration: none; [cite: 87]
+    display: inline-block; [cite: 88]
+}
+
+.btn-primary:hover {
+    background: #a67c3c; [cite: 91]
+    transform: scale(1.05); [cite: 92]
+}
+
+.btn-secondary {
+    background: #c59d5f; [cite: 94]
+    border: 2px solid white; [cite: 95]
+    color: white; [cite: 96]
+    padding: 12px 25px; [cite: 97]
+    border-radius: 50px; [cite: 98]
+    display: inline-block; [cite: 99]
+    transition: 0.3s; [cite: 100]
+}
+
+.btn-secondary:hover {
+    background: white; [cite: 104]
+    color: black; [cite: 105]
+    transform: scale(1.05); [cite: 106]
+}
+
+/* --- 4. ANIMASI --- */
+@keyframes fadeln {
+    from {
+        opacity: 0; [cite: 110]
+        transform: translateY(30px); [cite: 111]
+    }
+    to {
+        opacity: 1; [cite: 114]
+        transform: translateY(0); [cite: 115]
+    }
+}
+
+/* --- 5. ABOUT & MENU --- */
+.about {
+    padding: 60px; [cite: 121]
+    text-align: center; [cite: 122]
+}
+
+.menu {
+    padding: 80px 20px; [cite: 126]
+    background: #f5f5f5; [cite: 127]
+    text-align: center; [cite: 128]
+}
+
+.menu h2 {
+    font-size: 32px; [cite: 131]
+    margin-bottom: 40px; [cite: 132]
+}
+
+/* GRID & CARD */
+.grid {
+    display: grid; [cite: 136]
+    grid-template-columns: repeat(3, 1fr); [cite: 137]
+    gap: 30px; [cite: 138]
+}
+
+.card {
+    background: white; [cite: 142]
+    border-radius: 15px; [cite: 143]
+    overflow: hidden; [cite: 144]
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); [cite: 145]
+    transition: 0.4s; [cite: 146]
+    position: relative; [cite: 147]
+}
+
+.card-img {
+    height: 200px; [cite: 178]
+    overflow: hidden; [cite: 179]
+}
+
+.card-img img {
+    width: 100%; [cite: 181]
+    height: 100%; [cite: 182]
+    object-fit: cover; [cite: 183]
+    transition: 0.4s; [cite: 184]
+}
+
+.card-body {
+    padding: 20px; [cite: 159]
+}
+
+.card-body h3 {
+    margin: 10px 0; [cite: 162]
+    font-size: 18px; [cite: 188]
+}
+
+.card-body p {
+    color: #c59d5f; [cite: 165]
+    font-weight: bold; [cite: 166]
+    font-size: 14px; [cite: 191]
+}
+
+.card:hover {
+    transform: translateY(-10px); [cite: 171]
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2); [cite: 172]
+}
+
+.card:hover img {
+    transform: scale(1.1); [cite: 175]
+}
+
+/* --- 6. BOOKING SECTION --- */
+.booking {
+    padding: 80px 20px; [cite: 195]
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+                url('../images/bg2.jpg') center/cover no-repeat; [cite: 196, 197]
+    color: white; [cite: 198]
+}
+
+.booking-container {
+    max-width: 900px; [cite: 201]
+    margin: auto; [cite: 202]
+    text-align: center; [cite: 203]
+}
+
+.booking-text h2 {
+    font-size: 36px; [cite: 206]
+    margin-bottom: 10px; [cite: 207]
+}
+
+.booking-text p {
+    margin-bottom: 30px; [cite: 209]
+    font-size: 16px; [cite: 210]
+    color: #ddd; [cite: 211]
+}
+
+.booking-form {
+    background: rgba(255,255,255,0.1); [cite: 216]
+    padding: 30px; [cite: 217]
+    border-radius: 15px; [cite: 218]
+    backdrop-filter: blur(5px); [cite: 219]
+}
+
+.booking-form input {
+    width: 100%; [cite: 221]
+    padding: 12px; [cite: 222]
+    margin: 10px 0; [cite: 223]
+    border: none; [cite: 224]
+    border-radius: 8px; [cite: 225]
+    outline: none; [cite: 226]
+}
+
+.booking-form button {
+    width: 100%; [cite: 230]
+    padding: 12px; [cite: 231]
+    border: none; [cite: 232]
+    background: #c59d5f; [cite: 233]
+    color: white; [cite: 234]
+    border-radius: 30px; [cite: 235]
+    cursor: pointer; [cite: 237]
+    transition: 0.3s; [cite: 238]
+}
+
+.booking-form button:hover {
+    background: #a67c3c; [cite: 241]
+    transform: scale(1.03); [cite: 242]
+}
+
+/* --- 7. FOOTER SECTION --- */
+.footer {
+    background: #1c1c1c; [cite: 246]
+    color: #ccc; [cite: 247]
+    padding: 50px 20px 20px; [cite: 248]
+}
+
+.footer-container {
+    max-width: 1100px; [cite: 251]
+    margin: auto; [cite: 252]
+    display: grid; [cite: 253]
+    grid-template-columns: repeat(4, 1fr); [cite: 254]
+    gap: 30px; [cite: 255]
+}
+
+.footer-col h3, .footer-col h4 {
+    color: #fff; [cite: 259]
+    margin-bottom: 15px; [cite: 260]
+}
+
+.footer-col p {
+    font-size: 14px; [cite: 263]
+    margin: 5px 0; [cite: 264]
+}
+
+.social a {
+    display: block; [cite: 267]
+    text-decoration: none; [cite: 268]
+    color: #ccc; [cite: 269]
+    margin: 5px 0; [cite: 270]
+    transition: 0.3s; [cite: 271]
+}
+
+.social a:hover {
+    color: #c59d5f; [cite: 274]
+    padding-left: 5px; [cite: 275]
+}
+
+.footer-bottom {
+    text-align: center; [cite: 279]
+    margin-top: 30px; [cite: 280]
+    border-top: 1px solid #333; [cite: 281]
+    padding-top: 15px; [cite: 282]
+    font-size: 13px; [cite: 283]
+}
+
+/* --- 8. RESPONSIVE --- */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr; [cite: 287]
+    }
+}
+
+@media (max-width: 500px) {
+    .footer-container {
+        grid-template-columns: 1fr; [cite: 292]
+        text-align: center; [cite: 293]
+    }
+}
